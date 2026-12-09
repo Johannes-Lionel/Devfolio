@@ -3,14 +3,14 @@
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="A sample developer portfolio built with HTML, CSS, and JavaScript.">
-    <title>Alex Morgan — Developer Portfolio</title>
+    <meta name="description" content="The developer portfolio of Johannes Lionel.">
+    <title>Johannes Lionel — Developer Portfolio</title>
     <link rel="stylesheet" href="styles.css">
     <script src="script.js" defer></script>
   </head>
   <body>
     <header class="site-header">
-      <a class="wordmark" href="#home" aria-label="Alex Morgan home">AM<span>.</span></a>
+      <a class="wordmark" href="#home" aria-label="Johannes Lionel home">JL<span>.</span></a>
       <nav aria-label="Main navigation">
         <a href="#about">About</a>
         <a href="#projects">Projects</a>
@@ -23,13 +23,25 @@
 
     <main id="home">
       <section class="intro" id="about" aria-labelledby="intro-title">
-        <p class="eyebrow">HELLO, WORLD — I'M</p>
-        <h1 id="intro-title">Alex Morgan<span>.</span></h1>
-        <p class="intro-copy">
-          A curious, aspiring web developer who enjoys turning simple ideas into
-          useful, thoughtful experiences on the web.
-        </p>
-        <a class="button-link" href="#projects">Explore my projects <span aria-hidden="true">↓</span></a>
+        <div class="intro-content">
+          <p class="eyebrow">HELLO, WORLD — I'M</p>
+          <h1 id="intro-title">Johannes Lionel<span>.</span></h1>
+          <p class="intro-copy">
+            A curious web developer who enjoys turning clear ideas into useful,
+            thoughtful experiences with HTML, CSS, and JavaScript.
+          </p>
+          <a class="button-link" href="#projects">Explore my projects <span aria-hidden="true">↓</span></a>
+        </div>
+        <aside class="intro-card" aria-label="Skills and approach">
+          <p class="intro-card-label">MY APPROACH</p>
+          <h2>Learning by building.</h2>
+          <p>Thoughtful interfaces, clear structure, and a little polish in every detail.</p>
+          <ul class="skill-list" aria-label="Technologies">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+          </ul>
+        </aside>
       </section>
 
       <section class="projects-section" id="projects" aria-labelledby="projects-title">
@@ -43,36 +55,23 @@
 
         <div class="project-grid">
           <article class="project-card">
-            <div class="project-topline"><span>01</span><span>HTML · CSS</span></div>
-            <h3>FocusFlow</h3>
-            <p>A calm, single-page study planner for organizing tasks and breaks.</p>
-            <a href="https://example.com/" target="_blank" rel="noreferrer">
-              View sample project <span aria-hidden="true">↗</span>
+            <div class="project-topline"><span>01</span><span>HTML · CSS · JS</span></div>
+            <h3>DevFolio</h3>
+            <p>A responsive personal portfolio with semantic sections, a project grid, and a theme toggle.</p>
+            <a href="https://github.com/Johannes-Lionel/Devfolio" target="_blank" rel="noreferrer">
+              View repository <span aria-hidden="true">↗</span>
             </a>
           </article>
           <article class="project-card">
-            <div class="project-topline"><span>02</span><span>HTML · CSS · JS</span></div>
-            <h3>Local Lens</h3>
-            <p>A simple city guide that helps visitors find a few neighborhood favorites.</p>
-            <a href="https://example.com/" target="_blank" rel="noreferrer">
-              View sample project <span aria-hidden="true">↗</span>
-            </a>
-          </article>
-          <article class="project-card">
-            <div class="project-topline"><span>03</span><span>HTML · CSS</span></div>
-            <h3>Color Notes</h3>
-            <p>A tiny collection of accessible color palettes for personal web projects.</p>
-            <a href="https://example.com/" target="_blank" rel="noreferrer">
-              View sample project <span aria-hidden="true">↗</span>
+            <div class="project-topline"><span>02</span><span>FRONTEND</span></div>
+            <h3>Frontend Experiments</h3>
+            <p>Small interface exercises exploring layout, styling, and interactive details.</p>
+            <a href="https://github.com/Johannes-Lionel" target="_blank" rel="noreferrer">
+              Browse GitHub <span aria-hidden="true">↗</span>
             </a>
           </article>
         </div>
       </section>
-
-      <aside class="sample-notice" aria-label="Sample content notice">
-        Sample portfolio: the name, projects, and contact details are fictional.
-        Replace them with your own before publishing.
-      </aside>
     </main>
 
     <footer class="site-footer" id="contact">
@@ -81,11 +80,11 @@
         <h2>Let's connect.</h2>
       </div>
       <div class="contact-links">
-        <a href="mailto:alex.morgan@example.com">Email</a>
-        <a href="https://github.com/" target="_blank" rel="noreferrer">GitHub</a>
-        <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn</a>
+        <a href="mailto:jjohanneslionel@gmail.com">Email</a>
+        <a href="https://github.com/Johannes-Lionel" target="_blank" rel="noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/johanneslionel/" target="_blank" rel="noreferrer">LinkedIn</a>
       </div>
-      <p class="copyright">© <span id="year"></span> Alex Morgan · Built with care.</p>
+      <p class="copyright">© <span id="year"></span> Johannes Lionel · Built with care.</p>
     </footer>
   </body>
 </html>
